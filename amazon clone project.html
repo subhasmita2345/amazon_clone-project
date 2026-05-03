@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Amazon Clone</title>
+  <link rel="stylesheet" href="amazon.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">amazon.in</div>
+    <input type="text" placeholder="Search Amazon.in" />
+    <button>Search</button>
+    <div class="menu">
+      <span>Login</span>
+      <span>Orders</span>
+      <span>Cart (<span id="cart-count">0</span>)</span>
+    </div>
+  </header>
+
+  <main>
+    <h2>Welcome to Amazon</h2>
+    <p>Get best deals on top products</p>
+
+    <div class="products">
+      <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/61+Q6Rh3OQL._SL1500_.jpg" alt="Smartphone">
+        <h3>Smartphone</h3>
+        <p>₹1,999</p>
+        <button onclick="addToCart('Smartphone')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/71vFKBpKakL._SL1500_.jpg" alt="Laptop">
+        <h3>Laptop</h3>
+        <p>₹12,499</p>
+        <button onclick="addToCart('Laptop')">Add to Cart</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
